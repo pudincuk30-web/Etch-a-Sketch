@@ -13,6 +13,7 @@ button.addEventListener("click", (event)=>{
         const canvasToRemove = document.querySelector(".container");
         body.removeChild(canvasToRemove);
         setCanvas(newSize);
+        makeTrail();
         // delete the old canvas, then make a new one
     } else {
         alert("no cant do buddy");
