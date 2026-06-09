@@ -10,6 +10,9 @@ button.addEventListener("click", (event)=>{
     newSize = prompt("Enter new size on the box below! (max 100)", 16);
     if (newSize < 100) {
         alert("ok wait");
+        const canvasToRemove = document.querySelector(".container");
+        body.removeChild(canvasToRemove);
+        setCanvas(newSize);
         // delete the old canvas, then make a new one
     } else {
         alert("no cant do buddy");
@@ -33,6 +36,7 @@ function setCanvas(size){
     }
     body.append(bigContainer, button);
 }
+
 setCanvas(newSize);
 
 const rowDiv = document.querySelectorAll(".rowContainer");
