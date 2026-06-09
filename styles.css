@@ -3,7 +3,18 @@ div{
     border : 2px solid black;
 }
 
+body{
+    display: flex;
+    flex-flow:row nowrap;
+    gap :10px ;
+}
 
+button{
+    display: flex;
+    flex-flow:row nowrap;
+    flex-basis: 100px;
+    flex: 0;
+}
 
 .container{
     display: flex;
