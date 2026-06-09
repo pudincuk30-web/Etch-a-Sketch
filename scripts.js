@@ -21,7 +21,7 @@ for(let i = 0; i < 16; i++){
 
 const rowDiv = document.querySelectorAll(".rowContainer");
 rowDiv.forEach((div) => {
-    div.addEventListener("mouseenter", ()=> {
+    div.addEventListener("mouseover", ()=> {
         div.classList.toggle("hovered");
     })
 })
