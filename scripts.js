@@ -1,8 +1,4 @@
 const body = document.querySelector("body");
-// make it so that bigContainer is made inside the function
-// instead of it being there from the start
-// create bigcontainer at start of function
-// append it at the end
 
 const button = document.querySelector("button");
 let newSize = 16;
@@ -14,7 +10,6 @@ button.addEventListener("click", (event)=>{
         body.removeChild(canvasToRemove);
         setCanvas(newSize);
         makeTrail();
-        // delete the old canvas, then make a new one
     } else {
         alert("no cant do buddy");
         return;

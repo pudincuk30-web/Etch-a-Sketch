@@ -7,13 +7,17 @@ body{
     display: flex;
     flex-flow:row nowrap;
     gap :10px ;
+    align-items: flex-start;
 }
 
 button{
     display: flex;
     flex-flow:row nowrap;
-    flex-basis: 100px;
     flex: 0;
+    flex-basis: 200px;
+    height: 200px;
+    justify-content: center;
+    align-items: center;
 }
 
 .container{
