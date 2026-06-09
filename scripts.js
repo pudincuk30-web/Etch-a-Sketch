@@ -12,11 +12,7 @@ for(let i = 0; i < 16; i++){
     }
     bigContainer.appendChild(columnContainer);
 
-    // now i want the grids to be marked black when my mouse hovers over them
-    // the color will stay like that
-    // check if mouse is over a square
-    // if it is then toggle a class that makes them black
-    // to make them black we'll use css to mark that class as black
+
 }
 
 const rowDiv = document.querySelectorAll(".rowContainer");
@@ -25,4 +21,21 @@ rowDiv.forEach((div) => {
         div.classList.toggle("hovered");
     })
 })
+
+// for now make the addeventlistener return a prompt that outputs the number of boxes inside container div
+// turn the for thing into a function
+// it will be called once when page loads
+// but it shall be called again once this size is entered
+const button = document.querySelector("button");
+let newSize = 16;
+button.addEventListener("click", (event)=>{
+    newSize = prompt("Enter new size on the box below! (max 100)", 16);
+    if (newSize < 100) {
+        alert("ok wait");
+    } else {
+        alert("no cant do buddy");
+        return;
+    }
+})
+
 
