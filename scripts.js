@@ -8,7 +8,7 @@ const button = document.querySelector("button");
 let newSize = 16;
 button.addEventListener("click", (event)=>{
     newSize = prompt("Enter new size on the box below! (max 100)", 16);
-    if (newSize < 100) {
+    if (newSize <= 100) {
         alert("ok wait");
         const canvasToRemove = document.querySelector(".container");
         body.removeChild(canvasToRemove);
