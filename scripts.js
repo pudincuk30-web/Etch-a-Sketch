@@ -36,12 +36,15 @@ function setCanvas(size){
     }
     body.append(bigContainer, button);
 }
+function makeTrail(){
+    const rowDiv = document.querySelectorAll(".rowContainer");
+    rowDiv.forEach((div) => {
+        div.addEventListener("mouseover", ()=> {
+            div.classList.toggle("hovered");
+        })
+    })
+}
+
 
 setCanvas(newSize);
-
-const rowDiv = document.querySelectorAll(".rowContainer");
-rowDiv.forEach((div) => {
-    div.addEventListener("mouseover", ()=> {
-        div.classList.toggle("hovered");
-    })
-})
+makeTrail();
