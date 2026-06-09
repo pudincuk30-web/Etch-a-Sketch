@@ -39,13 +39,15 @@ function setCanvas(size){
 function randomCol(){
     return Math.floor(Math.random() * 255);
 }
-
 function makeTrail(){
     const rowDiv = document.querySelectorAll(".rowContainer");
+    let opacity = 0.05;
     rowDiv.forEach((div) => {
         div.addEventListener("mouseover", ()=> {
             let color = `rgb(${randomCol()},${randomCol()},${randomCol()})`;
+            // make an opacity variable that gets added up by  for every interaction
             div.style.backgroundColor = color;
+            div.style.opacity = (opacity += 0.05);
         })
     })
 }
