@@ -1,4 +1,23 @@
-*{
-    background-color: rgb(29, 29, 43);
-    color: white;
+
+div{
+    border : 2px solid black;
+}
+
+.container{
+    display: flex;
+    flex-flow:column nowrap;
+    width: 400px;
+    height: 400px;
+}
+
+.columnContainer{
+    display: flex;
+    flex-flow: row nowrap;
+    flex: 1;
+}
+
+.rowContainer{
+    display: flex;
+    flex-flow: row nowrap;
+    flex: 1;
 }
