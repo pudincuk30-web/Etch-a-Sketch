@@ -32,11 +32,20 @@ function setCanvas(size){
     }
     body.append(bigContainer, button);
 }
+// make the color be randomized everytime
+// guess i'll have to make this an inline thing
+// make a random number generator for the color
+
+function randomCol(){
+    return Math.floor(Math.random() * 255);
+}
+
 function makeTrail(){
     const rowDiv = document.querySelectorAll(".rowContainer");
     rowDiv.forEach((div) => {
         div.addEventListener("mouseover", ()=> {
-            div.classList.toggle("hovered");
+            let color = `rgb(${randomCol()},${randomCol()},${randomCol()})`;
+            div.style.backgroundColor = color;
         })
     })
 }
